@@ -1,2 +1,1 @@
-Welcome to the hello-world wiki!
-Preved Medved!
+Welcome to the hello-world wiki!Preved Medved!
